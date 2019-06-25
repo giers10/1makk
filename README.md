@@ -5,4 +5,4 @@
   
 ![apple hq](https://media-assets-02.thedrum.com/cache/images/thedrum-prod/public-news-old-24834-master.BBCB--2x1--940.jpg)
 
-![Citizen](https://giers10.uber.space/giers10/citizen)
+![citizen](https://giers10.uber.space/giers10/citizen)
