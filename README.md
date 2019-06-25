@@ -1,6 +1,6 @@
 # 1makk
 ### "Du kommsch hier net rein" Teil 2
 
-2D video game based on "citizen" in which the player has to keep other citizen out of the group of his citizen  
+2D video game based on "citizen" in which the player has to keep other citizen out of the group of his/her citizen  
   
 ![apple hq](https://media-assets-02.thedrum.com/cache/images/thedrum-prod/public-news-old-24834-master.BBCB--2x1--940.jpg)
